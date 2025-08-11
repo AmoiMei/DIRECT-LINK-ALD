@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aladdin99 Bonus</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: url("REWARDSRM5.jpg") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 30px 20px;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    /* Dropdown Styles */
+    .lang-dropdown {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      user-select: none;
+    }
+
+    .dropdown-toggle {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid #fff;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .dropdown-toggle:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      right: 0;
+      top: 40px;
+      background: rgba(0, 0, 0, 0.8);
+      border: 1px solid #fff;
+      border-radius: 5px;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: all 0.3s ease;
+      z-index: 10;
+    }
+
+    .dropdown-menu.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .dropdown-menu div {
+      padding: 10px 15px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .dropdown-menu div:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #ffcc00;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    }
+
+    .bonus-message {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      font-weight: bold;
+      color: #ffffff;
+    }
+
+    .claim-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #00c2ff, #ff00c8);
+      color: white;
+      padding: 16px 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+      animation: pulse 2s infinite;
+      transition: all 0.3s ease;
+      margin-bottom: 20px;
+    }
+
+    .claim-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(255, 0, 200, 0.8);
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+      }
+      50% {
+        box-shadow: 0 0 25px rgba(255, 0, 200, 0.8);
+      }
+      100% {
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+      }
+    }
+
+    .terms {
+      font-size: 0.85rem;
+      color: #cccccc;
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .bonus-message {
+        font-size: 1rem;
+      }
+
+      .claim-btn {
+        padding: 14px 25px;
+        font-size: 1rem;
+      }
+
+      .container {
+        padding: 20px 15px;
+      }
+
+      .terms {
+        font-size: 0.75rem;
+      }
+
+      .dropdown-toggle {
+        font-size: 0.8rem;
+      }
+
+      .dropdown-menu div {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Animated Language Dropdown -->
+    <div class="lang-dropdown">
+      <div class="dropdown-toggle" onclick="toggleDropdown()">🌐 Language</div>
+      <div class="dropdown-menu" id="langMenu">
+        <div onclick="switchLang('en')">🇬🇧 English</div>
+        <div onclick="switchLang('ms')">🇲🇾 Bahasa Melayu</div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <h1 id="title">Join Us Now Aladdin99!!</h1>
+    <div class="bonus-message" id="message">🎁 Claim your rewards RM5 NOW!!! For FIRST REGISTRATION</div>
+    
+    <a class="claim-btn" href="https://tinyurl.com/4zzynzch" target="_blank" id="button">
+      🎉 Claim Your Bonus Now 🎉
+    </a>
+
+    <div class="terms" id="terms">
+      *Terms & Conditions apply. Bonus valid for first-time registrants only. <br>
+      Abuse or misuse of the system may result in forfeiture of rewards.
+    </div>
+  </div>
+
+  <!-- Language & Dropdown Script -->
+  <script>
+    function toggleDropdown() {
+      const menu = document.getElementById('langMenu');
+      menu.classList.toggle('show');
+    }
+
+    function switchLang(lang) {
+      const menu = document.getElementById('langMenu');
+      menu.classList.remove('show');
+
+      if (lang === 'ms') {
+        document.getElementById("title").textContent = "Sertai Kami Sekarang Aladdin99!!";
+        document.getElementById("message").textContent = "🎁 Dapatkan ganjaran RM5 SEKARANG!!! Untuk PENDAFTARAN PERTAMA";
+        document.getElementById("button").textContent = "🎉 Tuntut Bonus Anda Sekarang 🎉";
+        document.getElementById("terms").innerHTML = "*Terma & Syarat dikenakan. Bonus sah untuk pendaftaran kali pertama sahaja.<br> Penyalahgunaan sistem boleh menyebabkan kehilangan ganjaran.";
+      } else {
+        document.getElementById("title").textContent = "Join Us Now Aladdin99!!";
+        document.getElementById("message").textContent = "🎁 Claim your rewards RM5 NOW!!! For FIRST REGISTRATION";
+        document.getElementById("button").textContent = "🎉 Claim Your Bonus Now 🎉";
+        document.getElementById("terms").innerHTML = "*Terms & Conditions apply. Bonus valid for first-time registrants only.<br> Abuse or misuse of the system may result in forfeiture of rewards.";
+      }
+    }
+
+    // Close dropdown if clicked outside
+    window.onclick = function(event) {
+      if (!event.target.matches('.dropdown-toggle')) {
+        const dropdowns = document.getElementsByClassName("dropdown-menu");
+        for (let i = 0; i < dropdowns.length; i++) {
+          const openDropdown = dropdowns[i];
+          if (openDropdown.classList.contains('show')) {
+            openDropdown.classList.remove('show');
+          }
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>
